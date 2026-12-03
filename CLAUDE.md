@@ -105,6 +105,7 @@ Prefer modern Python patterns and keep code as simple as possible. Favour the st
 - **Module ordering**: Public functions come first in a module, followed by private helper functions (prefixed with `_`).
 - **DRY**: Avoid code duplication. When substantially similar logic appears in multiple places, extract it into a shared helper function.
 - **Block comments**: Functions with more than a few statements should have a single-line comment before each logical block, explaining its purpose in plain English.
+- **Test structure**: Every unit test and integration test function body must have clearly labeled `# Given`, `# When`, and `# Then` comment sections.
 
 ### settings.conf
 
